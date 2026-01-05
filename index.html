@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Battleship</title>
+  <style>
+    .cell {
+      width: 30px;
+      height: 30px;
+      border: 1px solid black;
+      display: inline-block;
+    }
+    #player-board, #enemy-board {
+      display: grid;
+      grid-template-columns: repeat(10, 30px);
+      margin-bottom: 20px;
+    }
+    .hit { background: red; }
+    .miss { background: lightgray; }
+  </style>
+</head>
+<body>
+  <h1>Battleship</h1>
+  <p id="status"></p>
+
+  <h2>Your Board</h2>
+  <div id="player-board"></div>
+
+  <h2>Enemy Board</h2>
+  <div id="enemy-board"></div>
+
+  <script type="module" src="./src/index.js"></script>
+</body>
+</html>
